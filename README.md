@@ -4,14 +4,12 @@ A lightweight WhatsApp desktop app for Linux, built with Qt6 WebEngine (Chromium
 
 ## Features
 
-- Official WhatsApp Web in a clean native window
-- Password lock screen
-- Tray icon with unread badge
-- Desktop notifications with sender name and message
-- Voice and video calls
-- Settings with auto-lock timer
-- Zoom with Ctrl + / Ctrl - / Ctrl 0
-- External links open in your default browser
+- Password lock screen inside the app
+- Privacy mode: while locked, notifications play sound only with no message text shown
+- Auto-lock timer in settings
+- Unread badge on the tray and dock icons
+- Low memory usage
+- Runs in the background from the tray
 
 ## Install
 
