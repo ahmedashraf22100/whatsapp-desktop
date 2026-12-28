@@ -631,6 +631,8 @@ private:
         s->setAttribute(QWebEngineSettings::WebRTCPublicInterfacesOnly, false);
         s->setAttribute(QWebEngineSettings::ScrollAnimatorEnabled, true);
         s->setAttribute(QWebEngineSettings::Accelerated2dCanvasEnabled, true);
+        s->setAttribute(QWebEngineSettings::JavascriptCanAccessClipboard, true);
+        s->setAttribute(QWebEngineSettings::JavascriptCanPaste, true);
         s->setAttribute(QWebEngineSettings::WebGLEnabled, false);
         s->setAttribute(QWebEngineSettings::PluginsEnabled, false);
         s->setAttribute(QWebEngineSettings::PdfViewerEnabled, false);
@@ -656,6 +658,7 @@ private:
             case QWebEnginePermission::PermissionType::DesktopVideoCapture:
             case QWebEnginePermission::PermissionType::DesktopAudioVideoCapture:
             case QWebEnginePermission::PermissionType::Notifications:
+            case QWebEnginePermission::PermissionType::ClipboardReadWrite:
                 perm.grant();
                 break;
             default:
