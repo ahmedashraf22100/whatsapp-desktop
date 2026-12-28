@@ -1,13 +1,31 @@
-# WhatsApp (Rust + Chromium)
+# WhatsApp for Linux
 
-- Rust shell: password lock screen, settings, feature registry.
-- Chromium engine: Qt WebEngine (Chromium) via the local webapp binary —
-  official WhatsApp Web, notifications, mic/camera, zoom Ctrl +/-/0,
-  external links in Brave, downloads to ~/Downloads, X closes fully.
-- Password: set by Ahmed on first run, salted iterated SHA-256 in
-  ~/.config/whatsapp-rust/lock.hash (0600), never logged.
-- Settings: ~/.config/whatsapp-rust/config.txt (key=value, extensible).
-- Future features: add to src/features.rs + a config key + a module.
-- Source: ~/Projects/whatsapp-rust on the laptop; binary ~/.local/bin/whatsapp-rust;
-  desktop entry local.whatsapp.WhatsApp (icon: whatsapp).
-- Whatsie untouched.
+A lightweight WhatsApp desktop app for Linux, built with Qt6 WebEngine (Chromium) and Rust.
+
+## Features
+
+- Official WhatsApp Web in a clean native window
+- Password lock screen
+- Tray icon with unread badge
+- Desktop notifications with sender name and message
+- Voice and video calls
+- Settings with auto-lock timer
+- Zoom with Ctrl + / Ctrl - / Ctrl 0
+- External links open in your default browser
+
+## Install
+
+```bash
+git clone https://github.com/ahmedashraf22100/whatsapp-desktop.git
+cd whatsapp-desktop
+chmod +x whatsapp-installer.sh
+./whatsapp-installer.sh
+```
+
+The installer checks for the required libraries (Qt6 WebEngine and Rust build tools). If they are already installed it builds right away; if not, it downloads them first.
+
+## Uninstall
+
+```bash
+./whatsapp-installer.sh --uninstall
+```
