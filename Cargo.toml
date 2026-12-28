@@ -1,0 +1,11 @@
+[package]
+name = "whatsapp-rust"
+version = "1.0.0"
+edition = "2021"
+description = "WhatsApp desktop for Ahmed: Rust shell, Chromium engine (Qt WebEngine), password lock"
+
+[dependencies]
+
+[profile.release]
+opt-level = 3
+strip = true
